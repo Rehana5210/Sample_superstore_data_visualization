@@ -1,0 +1,14 @@
+Column_Name,Data_Type,Description,Unique_Values,Nullable,Key_Characteristics,Examples
+Order ID,String,Unique identifier for each order,9994+,No,Primary Key - Alphanumeric format,CA-2016-152156
+Ship Mode,Categorical,Method of product delivery,4,No,Standard/Second Class/First Class/Same Day,Same Day
+Segment,Categorical,Customer business type classification,3,No,Consumer/Corporate/Home Office,Consumer
+Country,Categorical,Country of delivery,1,No,USA only,United States
+City,Categorical,City/municipality of delivery,500+,Rare,Granular geographic identifier,Houston
+State,Categorical,US state abbreviation,49,No,Two-letter state code,TX
+Region,Categorical,Geographic region grouping,4,No,East/West/South/Central,East
+Category,Categorical,Main product category,3,No,Furniture/Office Supplies/Technology,Furniture
+Sub-Category,Categorical,Specific product type,17,No,See data dictionary for 17 options,Chairs
+Sales,Numerical (Float),Revenue amount in USD,High,No,Can range from $0 to $10000+,1234.56
+Quantity,Integer,Number of units sold,15-20,No,Positive whole numbers,5
+Discount,Numerical (Float),Discount percentage applied,Variable,No,Range 0.0 to 1.0 (0% to 100%),0.15
+Profit,Numerical (Float),Net profit in USD,High,No,"Can be NEGATIVE (losses possible)",-45.67
